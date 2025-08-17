@@ -1,0 +1,132 @@
+{
+  "ports": [
+    {
+      "port": 20,
+      "protocol": "TCP",
+      "service": "FTP-DATA",
+      "description": "Передача данных FTP",
+      "risk": "low"
+    },
+    {
+      "port": 21,
+      "protocol": "TCP",
+      "service": "FTP",
+      "description": "Управление FTP-сессией",
+      "risk": "medium"
+    },
+    {
+      "port": 22,
+      "protocol": "TCP",
+      "service": "SSH",
+      "description": "Безопасный удаленный доступ",
+      "risk": "medium"
+    },
+    {
+      "port": 23,
+      "protocol": "TCP",
+      "service": "Telnet",
+      "description": "Нешифрованный удаленный доступ",
+      "risk": "high"
+    },
+    {
+      "port": 25,
+      "protocol": "TCP",
+      "service": "SMTP",
+      "description": "Отправка почты",
+      "risk": "medium"
+    },
+    {
+      "port": 53,
+      "protocol": "TCP/UDP",
+      "service": "DNS",
+      "description": "Система доменных имен",
+      "risk": "low"
+    },
+    {
+      "port": 80,
+      "protocol": "TCP",
+      "service": "HTTP",
+      "description": "Веб-серверы",
+      "risk": "low"
+    },
+    {
+      "port": 443,
+      "protocol": "TCP",
+      "service": "HTTPS",
+      "description": "Веб-серверы с шифрованием",
+      "risk": "low"
+    },
+    {
+      "port": 445,
+      "protocol": "TCP",
+      "service": "SMB",
+      "description": "Общие файлы Windows/Linux",
+      "risk": "high"
+    },
+    {
+      "port": 631,
+      "protocol": "TCP",
+      "service": "CUPS",
+      "description": "Сервер печати",
+      "risk": "low"
+    },
+    {
+      "port": 2049,
+      "protocol": "TCP/UDP",
+      "service": "NFS",
+      "description": "Сетевая файловая система",
+      "risk": "high"
+    },
+    {
+      "port": 3306,
+      "protocol": "TCP",
+      "service": "MySQL",
+      "description": "База данных MySQL",
+      "risk": "high"
+    },
+    {
+      "port": 3389,
+      "protocol": "TCP",
+      "service": "RDP",
+      "description": "Удаленный рабочий стол (Windows)",
+      "risk": "medium"
+    },
+    {
+      "port": 5432,
+      "protocol": "TCP",
+      "service": "PostgreSQL",
+      "description": "База данных PostgreSQL",
+      "risk": "high"
+    },
+    {
+      "port": 5900,
+      "protocol": "TCP",
+      "service": "VNC",
+      "description": "Удаленный графический доступ",
+      "risk": "high"
+    },
+    {
+      "port": 8080,
+      "protocol": "TCP",
+      "service": "HTTP-Alt",
+      "description": "Альтернативный порт для HTTP",
+      "risk": "low"
+    },
+    {
+      "port": 27017,
+      "protocol": "TCP",
+      "service": "MongoDB",
+      "description": "База данных MongoDB",
+      "risk": "high"
+    }
+  ],
+  "metadata": {
+    "risk_levels": {
+      "low": "Минимальный риск",
+      "medium": "Умеренный риск (требует настройки)",
+      "high": "Высокий риск (рекомендуется закрыть/защитить)"
+    },
+    "generated_at": "2023-11-20",
+    "source": "IANA и практический опыт"
+  }
+}

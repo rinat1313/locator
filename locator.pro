@@ -4,4 +4,11 @@ CONFIG -= app_bundle
 CONFIG -= qt
 
 SOURCES += \
-        main.cpp
+        main.cpp \
+        scanner.cpp
+
+HEADERS += \
+    scanner.h
+
+DISTFILES += \
+    portConfig.txt
