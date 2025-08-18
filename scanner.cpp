@@ -163,6 +163,9 @@ IPv4 createIpToString(const std::string &ipString)
     octs.push_back(text);
     IPv4 result;
 
-    result.oct1_ = std::atoi(octs[0]);
+    result.oct1_ = std::stoul(octs.at(0));
+    result.oct2_ = std::stoul(octs.at(1));
+    result.oct3_ = std::stoul(octs.at(2));
+    result.oct4_ = std::stoul(octs.at(3));
     return result;
 }

@@ -70,7 +70,7 @@ class scanner
 public:
     void setIntervalPorts(uint16_t start, uint16_t end);
     void setIntervalIp(const IPv4& start, const IPv4& end);
-    std::optional<std::vector<IPv4>> getWorkIp();
+    // std::optional<std::vector<IPv4>> getWorkIp();
     void setWaitTimer(int sec, int usec = 0);
     std::vector<std::string> getPingIp();
 
